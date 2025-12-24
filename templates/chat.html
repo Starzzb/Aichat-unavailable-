@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>AI聊天</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/mobile.css') }}">
+</head>
+<body>
+
+
+    <div class="app-container chat-container">
+        <!-- 顶部导航栏 -->
+        <header class="header chat-header">
+            <div class="back-btn">
+                <img src="/static/images/icons/back.png" alt="返回">
+            </div>
+            <div class="header-title" id="chat-title">AI助手</div>
+            <div class="header-avatar">
+                <img src="/images/avatars/default.png" alt="角色头像" id="chat-avatar">
+            </div>
+        </header>
+        
+        <!-- 聊天内容 -->
+        <main class="chat-area" id="chat-area">
+            <!-- 消息将通过JS动态添加 -->
+            <div class="message system-message">
+                <div class="message-content">你好！我是神鹰助手，装B我让你飞起来</div>
+            </div>
+        </main>
+        
+        <!-- 输入区域 -->
+        <footer class="input-area">
+            <input type="text" id="message-input" placeholder="输入消息...">
+            <button id="send-btn">
+                <img src="/static/images/icons/send.png" alt="发送">
+            </button>
+        </footer>
+    </div>
+
+    <!-- 网络状态指示器（可选） -->
+    <div class="network-status" id="network-status">
+        <span class="status-dot"></span> 网络连接正常
+    </div>
+
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+    <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>

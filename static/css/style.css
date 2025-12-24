@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+     background-color: transparent;
+    color: #333;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+.app-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* 头部样式 */
+.header {
+    height: 50px;
+    background-color: #07c160;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.1);
+    z-index: 100;
+}
+
+.header-title {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* 按钮基础样式 */
+.btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    padding: 5px;
+}
+
+/* 滚动区域 */
+.scroll-area {
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+}

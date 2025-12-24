@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>AI角色选择</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/mobile.css') }}">
+</head>
+<body class="index-page">
+    <!-- 流动模糊色块背景容器 -->
+    <div class="fluid-background">
+        <div class="color-blob blob-1"></div>
+        <div class="color-blob blob-2"></div>
+        <div class="color-blob blob-3"></div>
+        <div class="color-blob blob-4"></div>
+    </div>
+
+        <!-- 顶部并排的两个 GIF -->
+<div class="header-gif-container">
+    <img src="{{ url_for('static', filename='images/header-gif.gif') }}"  alt="顶部装饰GIF-1" class="header-gif">
+    <img src="{{ url_for('static', filename='images/header-gif2.gif') }}" alt="顶部装饰GIF-2" class="header-gif">
+</div>
+    
+    
+    <div class="app-container">
+        <!-- 顶部导航栏 -->
+        <header class="header">
+            <div class="header-title">AI角色选择</div>
+        </header>
+        
+        <!-- 角色列表 -->
+        <main class="personas-list">
+            <!-- 角色项将通过JS动态生成 -->
+        </main>
+    </div>
+
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
